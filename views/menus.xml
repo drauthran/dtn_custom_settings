@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <menuitem
+        id="menu_custom_settings_root"
+        name="Мій Додаток"
+        sequence="1"
+        web_icon="dtn_custom_settings,static/description/icon.png"/>
+
+    <menuitem
+        id="menu_custom_settings_app"
+        name="Головна"
+        parent="menu_custom_settings_root"
+        action="dtn_custom_settings.action_open_my_app_client"
+        sequence="10"/>
+
+    <menuitem
+        id="menu_custom_settings_configuration"
+        name="Конфігурація"
+        parent="menu_custom_settings_root"
+        sequence="100"/>
+
+    <menuitem
+        id="menu_custom_settings_config_settings"
+        name="Налаштування"
+        parent="menu_custom_settings_configuration"
+        action="dtn_custom_settings_action"
+        sequence="10"/>
+</odoo>

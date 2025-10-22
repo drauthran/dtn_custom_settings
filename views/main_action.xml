@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="action_open_my_app_client" model="ir.actions.client">
+        <field name="name">Головна</field>
+        <field name="tag">dtn_custom_settings.main_app_action</field>
+        <field name="target">current</field>
+    </record>
+</odoo>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <t t-name="dtn_custom_settings.MainApp" owl="1">
+        <div class="container o_content py-4">
+            <div class="jumbotron">
+                <h1 class="display-4">Вітаю у моєму додатку!</h1>
+                <p class="lead">Це головна сторінка (завантажена через OWL-компонент).</p>
+                <hr class="my-4"/>
+                <p>Статус кастомної функції, встановлений на сторінці налаштувань:</p>
+                
+                <div class="alert" t-att-class="state.isFeatureEnabled ? 'alert-success' : 'alert-danger'" role="alert">
+                    <h4 class="alert-heading">
+                        <t t-if="state.isFeatureEnabled">
+                            <i class="fa fa-check-circle"/> Функцію УВІМКНЕНО
+                        </t>
+                        <t t-else="">
+                            <i class="fa fa-times-circle"/> Функцію ВИМКНЕНО
+                        </t>
+                    </h4>
+                    <p>Щоб змінити цей статус, перейдіть в <a href="#" class="alert-link" t-on-click.prevent="onSettingsClick">Налаштування</a>.</p>
+                </div>
+            </div>
+        </div>
+    </t> </templates>
